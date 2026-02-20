@@ -1,0 +1,56 @@
+# --- OS / editor files ---
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+*~
+
+# VS Code workspace-local settings (optional to commit; keep default ignored)
+.vscode/
+
+# --- Logs / temp ---
+*.log
+tmp/
+temp/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Coverage / build artifacts
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- Rust ---
+# Build outputs
+target/
+
+# Backup files
+**/*.rs.bk

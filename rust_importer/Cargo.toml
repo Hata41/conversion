@@ -1,0 +1,22 @@
+[package]
+name = "rust_importer"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+build = "build.rs"
+
+[dependencies]
+burn = { version = "0.20.0", features = ["std"] }
+burn-ndarray = "0.20.0"
+burn-store = "0.20.1"
+ndarray = "0.15"
+ndarray-npy = "0.8"
+
+[build-dependencies]
+burn-import = { version = "0.20.0", default-features = false, features = ["onnx"] }
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3

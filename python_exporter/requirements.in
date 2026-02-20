@@ -1,0 +1,5 @@
+jax[cpu]
+flax
+jax2onnx
+numpy
+onnx
